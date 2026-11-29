@@ -1,6 +1,6 @@
 # Mahdi Ghadamgahi: Machine Learning & Computer Vision Portfolio
 
-ML engineer (MSc Computer Science, Politecnico di Milano) with 6+ years building ML pipelines for computer vision
+ML engineer (MSc Computer Science, Politecnico di Milano) building ML pipelines for computer vision
 in industrial settings: anomaly detection, synthetic defect data and deployment to edge hardware. More recently,
 generative AI systems for creative production.
 
