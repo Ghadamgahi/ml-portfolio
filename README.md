@@ -50,12 +50,6 @@ Take-home tasks from job applications.
 | [GNSS projection and heading](technical-assessments/gnss-projection-heading) | Estimates vehicle heading from GNSS fixes and projects a roof-mounted antenna to the ground using roll and pitch | Python, NumPy, pandas, Matplotlib |
 | [Student performance analysis in Excel](technical-assessments/excel-student-analysis) | Formula-driven gradebook for 32 students and 5 courses, with per-student analysis, top-5 ranking and a self-updating dashboard | Excel (AVERAGEIF, MAXIFS, COUNTIFS, RANK.EQ, INDEX/MATCH, charts) |
 
-### Generative AI
-
-| Project | What it does | Key tech |
-|---|---|---|
-| [Generative AI video production pipeline](https://ghadamgahi.github.io/laverna.html) | A serialised AI-generated media property run solo: four consistent virtual characters, music videos, a short film and daily short-form publishing (case study on my website) | Seedance, Seedream, prompt-system design, Premiere Pro |
-
 ## Skills demonstrated in this repository
 
 * **Computer vision:**
